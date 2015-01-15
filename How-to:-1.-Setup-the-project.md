@@ -7,11 +7,11 @@
 
     $ git remote add origin git@github.com:crowdint/kardex-crowdint-com.git
     $ git remote add heroku git@heroku.com:kardex-crowdint-com.git
-    $ git remote add integration git@heroku.com:kardex-integration.git
+    $ git remote add integration git@heroku.com:stage-kardex.git
 
 * origin - for `development`
 * heroku - for `production`
-* integration - for `production`
+* integration - for `stage`
 
 ### Database creation
 
